@@ -1,0 +1,10 @@
+# robots.txt for Praxis Sarai Zeller
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://praxis-ansbach.de/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 10
