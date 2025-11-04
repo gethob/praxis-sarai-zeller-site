@@ -1,5 +1,5 @@
 <script setup>
-import ContactForm from '@/components/Forms/ContactForm.vue'
+// import ContactForm from '@/components/Forms/ContactForm.vue'
 </script>
 
 <template>
@@ -104,14 +104,14 @@ import ContactForm from '@/components/Forms/ContactForm.vue'
           </div>
 
           <!-- Contact Form -->
-          <div class="contact-form-wrapper">
+          <!-- <div class="contact-form-wrapper">
             <h2 class="contact-form__title">Schreiben Sie uns</h2>
             <p class="contact-form__description">
               Nutzen Sie unser Kontaktformular für allgemeine Anfragen.
               Wir melden uns schnellstmöglich bei Ihnen.
             </p>
             <ContactForm />
-          </div>
+          </div> -->
         </div>
       </div>
     </section>
